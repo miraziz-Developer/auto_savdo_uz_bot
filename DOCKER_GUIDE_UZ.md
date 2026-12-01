@@ -34,7 +34,7 @@ cd /Users/mirazizerkinaliyev_dev/Documents/avtosavdouz
 
 ```bash
 # .env faylini yaratish  
-cp .env.docker .env
+cp .env.example .env
 
 # Build qilish
 docker-compose build
