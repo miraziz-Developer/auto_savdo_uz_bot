@@ -21,8 +21,8 @@ echo ""
 # Check if .env file exists
 if [ ! -f ".env" ]; then
     echo "📝 .env faylini yaratish..."
-    cp .env.docker .env
-    echo "✅ .env yaratildi (.env.docker dan)"
+    cp .env.example .env
+    echo "✅ .env yaratildi (.env.example dan)"
     echo ""
     echo "⚠️  DIQQAT: .env faylini tekshiring!"
     echo "   Kerakli ma'lumotlarni to'ldiring:"
